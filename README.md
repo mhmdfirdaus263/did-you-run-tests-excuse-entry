@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/mhmdfirdaus263/did-you-run-tests-excuse-entry/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/mhmdfirdaus263/did-you-run-tests-excuse-entry/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 
-I did run the tests — all 412 passed in my head, and the only reason CI disagrees is that it can't read my mind yet.
+I did run the tests — all 412 passed in my head. CI failing only proves the pipeline can't read my mind yet, so I filed it as a CI bug: 'pipeline lacks telepathy'.
 
 ## Run it
 

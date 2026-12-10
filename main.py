@@ -5,8 +5,9 @@ One line. No dependencies, no network, no excuses about the excuse.
 """
 
 EXCUSE = (
-    "I did run the tests — all 412 passed in my head, "
-    "and the only reason CI disagrees is that it can't read my mind yet."
+    "I did run the tests — all 412 passed in my head. "
+    "CI failing only proves the pipeline can't read my mind yet, "
+    "so I filed it as a CI bug: 'pipeline lacks telepathy'."
 )
 
 
